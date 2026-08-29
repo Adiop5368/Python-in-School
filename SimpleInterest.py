@@ -5,3 +5,4 @@ SI=(p*r*t)/100.0
 print(f"Principle: {p}")
 print(f"Interest: {SI}")
 print(f"Amount: ",SI+p)
+print("Aditya Kumar")
